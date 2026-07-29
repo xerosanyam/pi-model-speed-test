@@ -1,0 +1,45 @@
+{
+  "name": "pi-model-speed-test",
+  "version": "0.1.0",
+  "description": "Benchmark your scoped Pi models and show the fastest one in the footer.",
+  "license": "MIT",
+  "author": "Sanyam Jain",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xerosanyam/pi-model-speed-test.git"
+  },
+  "homepage": "https://github.com/xerosanyam/pi-model-speed-test#readme",
+  "bugs": {
+    "url": "https://github.com/xerosanyam/pi-model-speed-test/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "llm",
+    "benchmark",
+    "latency",
+    "model-speed"
+  ],
+  "files": [
+    "extensions",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "check": "pi --no-extensions -e ./extensions/model-speed-test.ts --list-models >/dev/null",
+    "pack:check": "npm pack --dry-run"
+  }
+}
